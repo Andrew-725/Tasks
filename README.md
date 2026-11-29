@@ -14,4 +14,10 @@ Geek组考核
 - [问题解决记录](./问题解决记录2.md)
 - [Git进阶](./Git进阶-note.md)
 - [主线任务2](./note2.md)
+## 第三阶段
+- [HTML学习笔记]（./HTML-note.md）
+- [CSS学习笔记]（./CSS-note.md）
+- [JavaScript学习笔记]（./JavaScript-note.md）
+- [静态网页]（./static web pages.md）
+- [编后感]（./feeling.md）
 
