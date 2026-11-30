@@ -1,1 +1,1 @@
-[静态网页](./https://github.com/Andrew-725/geek-VS--/settings/pages)
+[静态网页](./https://github.com/Andrew-725/geek-VS--/blob/main/index.html)
