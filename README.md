@@ -20,5 +20,4 @@ Geek组考核
 - [JavaScript学习笔记](./JavaScript-note.md)
 - [静态网页](./static-webpages.md)
 - [编后感](./feeling.md)
-- [其他想法](./other-feeling.md)
 
