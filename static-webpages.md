@@ -1,1 +1,1 @@
-[静态网页](./index.html)
+[静态网页](./https://andrew-725.github.io/geek-VS--/)
