@@ -18,7 +18,7 @@ Geek组考核
 - [HTML学习笔记](./HTML-note.md)
 - [CSS学习笔记](./CSS-note.md)
 - [JavaScript学习笔记](./JavaScript-note.md)
-- [静态网页](./static web pages.md)
+- [静态网页](./static-webpages.md)
 - [编后感](./feeling.md)
 - [主线任务3](./note3.md)
 
